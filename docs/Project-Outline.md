@@ -390,4 +390,4 @@ The project repository contains the application files and supporting documentati
 
 ## Appendix E: APK QR Code
 
-<img width="732" height="732" alt="CampusWeather_APK_QR_Code" src="https://github.com/user-attachments/assets/7b93f685-3568-49b6-bd20-a9a307ddeba3" />
+<img width="332" alt="CampusWeather_APK_QR_Code" src="https://github.com/user-attachments/assets/7b93f685-3568-49b6-bd20-a9a307ddeba3" />
