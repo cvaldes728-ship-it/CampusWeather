@@ -371,10 +371,10 @@ Open-Meteo. (n.d.). *Weather Forecast API*. https://open-meteo.com/en/docs
 ## Appendix A: Application Screenshots
 
 
-<img width="331" height="611" alt="screens (1)" src="https://github.com/user-attachments/assets/75b93fc3-7021-454a-9661-d3e8dbc23dbf" />
-<img width="332" height="612" alt="screens (2)" src="https://github.com/user-attachments/assets/90446338-6553-46cf-a2c2-a08495d72157" />
-<img width="458" height="821" alt="screens (3)" src="https://github.com/user-attachments/assets/c0a00c26-b978-4873-9151-5878f474d853" />
-<img width="462" height="816" alt="screens (4)" src="https://github.com/user-attachments/assets/32096d94-2c38-4c09-8ea4-807ddd9a78e5" />
+<img width="300" alt="screens (1)" src="https://github.com/user-attachments/assets/75b93fc3-7021-454a-9661-d3e8dbc23dbf" />
+<img width="300" alt="screens (2)" src="https://github.com/user-attachments/assets/90446338-6553-46cf-a2c2-a08495d72157" />
+<img width="350" alt="screens (3)" src="https://github.com/user-attachments/assets/c0a00c26-b978-4873-9151-5878f474d853" />
+<img width="350" alt="screens (4)" src="https://github.com/user-attachments/assets/32096d94-2c38-4c09-8ea4-807ddd9a78e5" />
 
 ## Appendix B: MIT App Inventor Project
 
